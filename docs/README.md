@@ -26,7 +26,7 @@
 
 ## 🏗️ 1. 전체 아키텍처 및 기술 스택
 
-> **💡 지도 교수님 피드백 반영 및 단일 백엔드 통합 ([ADR-0004](./planning/decisions/ADR-0004-unify-fastapi-postgresql-backend.md))**  
+> **💡 지도 교수님 피드백 반영 및 단일 백엔드 통합 ([ADR-0004](../planning/decisions/ADR-0004-unify-fastapi-postgresql-backend.md))**  
 > 2인 팀 규모 대비 불필요했던 **Java + Python 서버 이원화의 오버엔지니어링을 해소**하고, 교수님 권고 스택인 **`FastAPI + PostgreSQL` 단일 백엔드**로 통합하였습니다.  
 > 기존 `java-backend/`는 학습 및 아키텍처 비교용 레퍼런스로 보존되며, 실제 서비스 운영 및 모바일 연동은 `python-ai-backend(포트 8000)` 단일 서버로 실행됩니다.
 
